@@ -1,0 +1,9 @@
+# Typography craft and Cyrillic
+1. Select an actual typeface based on brand character, target scripts, readability and license. Evaluate glyph shapes, x-height, counters, spacing, numerals and weight range using representative strings, not English-only samples.
+2. Establish semantic roles: display (campaign only), page title, section title, body, compact data, label, caption. Use 1–2 families and intentional weights. A modular scale is a hypothesis; use optical overrides when evidence supports them.
+3. Start with body 16/24, compact data 14/20, labels 13/18, page title 32/38 and display fluid 40–76px; these are possible starting points, not rules. Check actual metrics and zoom. Avoid shrinking essential text to fit a layout.
+4. Compare typographic hierarchy in grayscale. If all headings use 600 and same size, create contrast through size, weight, alignment and space. Reserve uppercase tracking for short labels; Cyrillic uppercase can become especially wide.
+5. Russian samples: «Подтвердите изменения», «Санкт-Петербург», «Незавершённые операции», «1 250 000,50 ₽», «№ 12–А», «Счёт № 000019». Test ё, й, Ж, Д, Щ, ₽, en dash and nonbreaking spaces. Ensure no faux bold or missing glyph fallback.
+6. Use tabular numerals for comparable columns, localized number formatting and correct date order. Align decimal places when comparison matters; do not fake a minus sign with decorative color.
+7. For font loading check WOFF2 coverage, fallback metrics, font-display, critical preload, weight subsets and license. No remote font requirement. If serif display lacks Cyrillic, select a compatible family or change the direction.
+8. Text scales must survive 200% zoom and narrow reflow. Avoid fixed height on headings, buttons and translated labels; use min-height and natural wrap. Clamp display size, not the user's ability to increase text.

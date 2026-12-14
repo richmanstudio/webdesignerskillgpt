@@ -5,3 +5,5 @@ Analyze hierarchy, composition, type scale, density, spacing, navigation, visual
 Sources: https://agentskills.io/specification ; https://www.nngroup.com/articles/ten-usability-heuristics/ ; https://www.w3.org/TR/WCAG22/ ; https://web.dev/articles/vitals ; https://developer.mozilla.org/ ; https://www.w3.org/WAI/ARIA/apg/ .
 Refresh procedure: for major projects verify source URLs, latest docs/version and live behavior; add dated notes, retire stale entries, never overwrite prior observation without preserving history. Quarterly maintenance can be manual; no background update is built in.
 2026 candidates: restrained color, expressive typography, editorial composition and selective scroll-driven motion are hypotheses to test, not universal trends. Awards favor creative presentation and are not representative of all production interfaces. Use research by segment and date.
+
+See [December 2026 snapshot](research-2026.md) and [atlas](atlas.md). Use [market lenses](market-lenses.md) as hypotheses to verify, not observed live screenshots.

@@ -12,6 +12,33 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - run: python skills/design-intelligence/scripts/validate.py
       - run: python -m unittest discover -s tests -v
       - run: node --check skills/design-intelligence/scripts/audit-browser.cjs
+      - run: node --check skills/design-intelligence/examples/gallery.js
+      - run: node --test tests/scripts.test.cjs
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --ignore-scripts playwright@1.58.2 axe-core@4.10.3 pngjs@7.0.0
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - run: node tests/gallery-browser.cjs
+      - name: Audit gallery in Chromium
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/di-server.log 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/skills/design-intelligence/examples/gallery.html >/dev/null && break; sleep 1; done
+          DI_AXE=1 DI_WIDTHS=320,390,1440 node skills/design-intelligence/scripts/audit-browser.cjs http://127.0.0.1:8765/skills/design-intelligence/examples/gallery.html design-audit
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gallery-audit
+          path: design-audit/
+          if-no-files-found: ignore

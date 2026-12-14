@@ -14,3 +14,5 @@ Map task (transaction, exploration, utility, narrative), density, audience, bran
 | 3D / immersive | Product demonstration, storytelling | Core workflow depends on GPU; always provide fallback |
 | Typographic-led | Strong message, low asset budget | Oversized display text overwhelming content |
 Combine by assigning roles, e.g. editorial marketing + operational product UI sharing type and colors. Evaluate fit 0–2 on task, brand, audience, assets, implementation; reject any direction failing essential usability. This score is a decision aid, not empirical.
+
+For practical composition see [layout recipes](layout-recipes.md) and [brand direction](brand-direction.md); for typography see [typography](typography.md). Never let these recipes replace project-specific content and evidence.

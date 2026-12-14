@@ -1,0 +1,24 @@
+[
+  {
+    "case": "replace-with-case-id",
+    "trial": "1",
+    "model": "exact model identifier",
+    "settings": "starting commit, prompt, tools, budget and settings",
+    "reviewer": "anonymous reviewer code",
+    "mode": "baseline",
+    "score": 0,
+    "gates_passed": false,
+    "evidence": "replace with actual review evidence; placeholder is NOT a result"
+  },
+  {
+    "case": "replace-with-case-id",
+    "trial": "1",
+    "model": "exact model identifier",
+    "settings": "starting commit, prompt, tools, budget and settings",
+    "reviewer": "anonymous reviewer code",
+    "mode": "skill",
+    "score": 0,
+    "gates_passed": false,
+    "evidence": "replace with actual review evidence; placeholder is NOT a result"
+  }
+]

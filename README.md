@@ -1,4 +1,4 @@
-# Design Intelligence 2026
+# Design Intelligence 2026 — 1.0.0
 
 An open, evidence-led Agent Skill for senior web design, art direction, product UX, frontend delivery and visual QA. Russian and global reference traditions; no mandatory paid tools, design framework or MCP server. Designed for capable coding agents including Codex; not a model fine-tune.
 
@@ -34,6 +34,12 @@ python3 -m unittest discover -s tests -v
 ```
 Browser audit (optional, using Playwright already installed in the target project): copy `scripts/audit-browser.cjs` into that project, then run `node audit-browser.cjs http://localhost:3000/ ./design-audit`. Install compatible Playwright and its browsers if absent; see official docs. The script is diagnostic, not proof of WCAG compliance.
 
-Read [evaluation protocol](evals/README.md) and [coverage](docs/coverage.md). Real model benchmark results are not yet established. Source links are a curated research starting point, not copied brand manuals. Verify current versions and live interfaces during each project.
+Read [evaluation protocol](evals/README.md) and [coverage](docs/coverage.md). Version 1.0 is a feature-complete skill package; comparative model benchmark results are not yet established. Source links are a curated research starting point, not copied brand manuals. Verify current versions and live interfaces during each project.
 
 MIT license for original content; third-party sources and trademarks retain their respective rights.
+
+## Advanced resources
+- [Documented design atlas](skills/design-intelligence/references/atlas.md) and [December 2026 evidence](skills/design-intelligence/references/research-2026.md).
+- [Original working examples](skills/design-intelligence/examples/README.md): open gallery.html locally.
+- [Release and visual QA](skills/design-intelligence/references/release-gates.md).
+- [Evaluation guide](skills/design-intelligence/references/evaluation.md).

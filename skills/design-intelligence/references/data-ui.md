@@ -1,0 +1,8 @@
+# Data-rich interface craft
+Start from decisions users need to make. Define units, date/time range, data freshness, missing values, direction of change and data ownership. Never use a metric without context or a graph for decoration.
+Tables: use native table semantics for tabular data, meaningful caption and headers, numeric alignment, sortable button labels/aria-sort, predictable selection and pagination. Keep filter scope explicit. For large datasets consider server pagination or virtualization only when necessary; test keyboard and screen reader access. Sticky headers must not hide focus.
+Selection: distinguish page selection from all filtered records. Communicate count and batch action consequences. Avoid putting too many incompatible controls in one cell. Provide meaningful no-results, loading and error states.
+Charts: bar for comparison, line for ordered trends, scatter for relation; choose baseline and units honestly. Use meaningful annotations and color plus non-color cues. Provide table/text alternative. Do not fabricate data. Test long labels and narrow container.
+Esports: show event, phase, timezone, team/player, score/status, format and source. Use bracket only if it helps follow competition, provide linear list alternative. Never show live-looking status without actual data.
+Finance: clearly distinguish balances, pending amounts, fees and available funds. Preserve exact values in transactions; use localized compact notation only for overview. No misleading performance claims.
+Source lenses: Gravity UI Table, Taiga UI filters, Carbon data table; see [atlas](atlas.md).

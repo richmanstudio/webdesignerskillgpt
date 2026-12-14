@@ -1,0 +1,5 @@
+# Figma and implementation handoff
+If Figma and permission exist: inspect existing design library, styles, variables, component sets and naming. Establish frame names route/state/width, use auto layout and semantic tokens, constrain responsive content, avoid flattened screenshots as design deliverable. Use variants for interactive states and density; annotate non-visual behavior (focus, semantics, error handling, API contracts) separately.
+Map token names to code aliases and document exceptions. Do not imply a visual mock is working functionality. For prototype use meaningful links and scenarios; for actual code keep runtime as source of behavior.
+Without Figma: produce equivalent route/state matrix, text wireframes or native HTML examples, token manifest, screenshots and component contracts. Do not require paid plans or external connectors. Never claim Figma operations without tool results.
+Deliver: design thesis, approved constraints, files/frames, components and states, responsive decisions, asset/license list, code mapping and acceptance criteria. Changes to live design file or publication require user authorization and permissions.

@@ -1,0 +1,13 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict');
+const {compare}=require('../skills/design-intelligence/scripts/compare-images.cjs');
+const {config}=require('../skills/design-intelligence/scripts/audit-browser.cjs');
+const pixel=(n)=>({width:1,height:1,data:Buffer.from([n,n,n,255])});
+test('identical images',()=>assert.equal(compare(pixel(10),pixel(10)).percentage,0));
+test('different images',()=>assert.equal(compare(pixel(0),pixel(255)).percentage,100));
+test('threshold',()=>assert.equal(compare(pixel(0),pixel(16),16).changed,0));
+test('size mismatch',()=>assert.throws(()=>compare(pixel(0),{...pixel(0),width:2}),/dimensions/));
+test('invalid threshold',()=>assert.throws(()=>compare(pixel(0),pixel(1),-1),/Threshold/));
+test('safe URL',()=>assert.throws(()=>config(['file:///etc/passwd']),/HTTP/));
+test('credentials rejected',()=>assert.throws(()=>config(['https://a:b@example.com']),/credentials/));
+test('default config',()=>assert.ok(config(['http://localhost:3000']).widths.includes(320)));

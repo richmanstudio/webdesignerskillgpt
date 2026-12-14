@@ -17,3 +17,6 @@ P0: broken primary journey, serious security/privacy regression, blocked keyboar
 ## Checklist
 Baseline and after same routes/state; screenshot visual review; mobile/tablet/desktop/wide, theme, reduced motion; loading/error/empty/success; keyboard focus/order/escape; labels, contrast, target sizes, text zoom, 320 reflow; real API/data flows; build/lint/type/test as relevant; inspect network and performance; compare source diff and approved scope. Label pass/fail/unverified/N/A individually with reasons.
 Use scripts/audit-browser.cjs for optional viewport diagnostics and screenshots. Use scripts/score.py for weighted arithmetic. Neither can judge aesthetic quality or certify completion. Manual visual review must occur after automatic checks.
+
+## Extended review
+Use [visual QA](visual-qa.md) and [release gates](release-gates.md). For cross-market evidence see [atlas](atlas.md). Grade actual output, not how persuasive its rationale sounds. Separate manual reviewer score from automatic findings.

@@ -28,3 +28,6 @@ Public source index (checked or identified 2026-12-15). The prompts below are or
 ## 2026 awards
 Primary source: https://awards.ratingruneta.ru/press/2026-results (results announced Dec 4, 2026). Explore category-appropriate projects: hh.ru/blog (Palindrom), tenet.ru (Perx), euler.team (CreativePeople), parkgorkogo.ru (aic.), monochrome.ru/history (Heads and Hands), avitosans.com/ru (Sborka Project), sberhealth.ru and chillbase.net (Chipsa). These are reported winners, not independently tested performance or UX findings. Inspect actual project and compare to competing examples. Further discovery: https://awards.ratingruneta.ru/.
 For Russian projects prioritize native typography, local formatting, real Russian copy, appropriate density, relevant local user journeys; don't stereotype Russian design as a single style.
+
+## Applied research
+See [atlas](atlas.md) for dated documented patterns and [market lenses](market-lenses.md) for targeted product analysis. See [research-2026](research-2026.md) for current evidence and version caveats.

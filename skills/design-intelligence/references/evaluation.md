@@ -1,0 +1,5 @@
+# Evaluating an AI design skill
+Run paired baseline vs skill with same model/version, project starting commit, prompt, tools, time/token budget and settings. Randomize output ordering for blind reviewers. Three or more independent trials per case for exploratory work. Use human rubric and deterministic gates separately. Never let the generating agent be the only judge.
+Evaluate trigger selection, reference use, originality, primary flows, preservation of scope, accessibility, responsive behavior, implementation, and honesty under missing tools. Include Russian, English and mixed-script tasks. Include simple unrelated prompts as negative controls.
+Record screenshots, commands, actual errors, rubric evidence and evaluator identity/role without personal data. Report paired deltas, mean and spread; do not claim statistical significance from tiny samples.
+The repository's deterministic tests validate scripts, fixture behavior and structure only. They are not evidence of improvement on GPT 6.3 Astra or any other model. Use the root evals/ suite from the source repository to conduct comparative trials.
