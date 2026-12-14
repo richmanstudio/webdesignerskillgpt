@@ -43,3 +43,17 @@ MIT license for original content; third-party sources and trademarks retain thei
 - [Original working examples](skills/design-intelligence/examples/README.md): open gallery.html locally.
 - [Release and visual QA](skills/design-intelligence/references/release-gates.md).
 - [Evaluation guide](skills/design-intelligence/references/evaluation.md).
+
+## Optional advanced diagnostics
+Use a disposable test workspace with compatible Node.js and installed Playwright browsers. No tools below are needed for loading the skill.
+
+```sh
+npm install --no-save playwright@1.58.2 axe-core@4.10.3 pngjs@7.0.0
+npx playwright install chromium firefox webkit
+DI_BROWSERS=chromium,firefox,webkit DI_THEMES=both DI_AXE=1 node skills/design-intelligence/scripts/audit-browser.cjs http://localhost:3000 ./design-audit
+node skills/design-intelligence/scripts/compare-images.cjs before.png after.png diff.png
+python3 skills/design-intelligence/scripts/benchmark.py reviewed-trials.json
+node --test tests/scripts.test.cjs
+node tests/gallery-browser.cjs
+```
+PowerShell: set environment variables with `$env:DI_AXE = '1'`, `$env:DI_BROWSERS = 'chromium,firefox,webkit'` before the command. Audit only authorized URLs; screenshots can contain private information. The theme matrix sets the browser preference, not the application's own theme switch. Pixel diff measures change, not quality. For benchmark input see [trial template](evals/trial-template.json); replace all placeholders with measured reviews. CI pins Ubuntu 24.04 for the selected Playwright version.
