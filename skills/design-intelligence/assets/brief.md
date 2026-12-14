@@ -1,0 +1,14 @@
+# Design brief
+- Scope / non-goals:
+- User, main job, business objective:
+- Approved constraints and existing stack:
+- Baseline routes / screenshots / commit:
+- Research: source | date | page | observation | inference | transfer risk
+- Directions compared:
+- Visual thesis / 3 rules / 3 exclusions:
+- Information architecture and flows:
+- Tokens, typography, layout, states, assets:
+- Responsive transformations:
+- Accessibility and performance targets:
+- Implementation plan, tests and rollback:
+- Assumptions and blockers:

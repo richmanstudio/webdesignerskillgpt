@@ -1,3 +1,39 @@
 # Design Intelligence 2026
 
-A modular, evidence-led web design Agent Skill. Initial repository bootstrap.
+An open, evidence-led Agent Skill for senior web design, art direction, product UX, frontend delivery and visual QA. Russian and global reference traditions; no mandatory paid tools, design framework or MCP server. Designed for capable coding agents including Codex; not a model fine-tune.
+
+## Install (Codex)
+
+Clone this repository, then copy the entire `skills/design-intelligence` directory to your project's `.agents/skills/design-intelligence` or to your user-level `~/.agents/skills/design-intelligence`. Restart/reload the agent if needed. On Windows use the equivalent user home directory.
+
+```sh
+git clone https://github.com/richmanstudio/webdesignerskillgpt.git
+mkdir -p .agents/skills
+cp -R webdesignerskillgpt/skills/design-intelligence .agents/skills/
+```
+
+PowerShell, from the target project:
+```powershell
+git clone https://github.com/richmanstudio/webdesignerskillgpt.git
+New-Item -ItemType Directory -Force .agents/skills | Out-Null
+Copy-Item -Recurse webdesignerskillgpt/skills/design-intelligence .agents/skills/
+```
+
+Invoke: `$design-intelligence Redesign this dashboard, preserve all functional flows, and verify in the browser.`
+Russian: `$design-intelligence Проведи редизайн сайта на уровне ведущих российских и международных продуктов. Сохрани функциональность, проверь все состояния и адаптивность.`
+
+Other agents: import the complete directory according to their Agent Skills instructions. Chat-only use: provide SKILL.md and relevant references; browser/terminal tasks require those capabilities.
+
+## What it does
+Research → design strategy → art direction → UX and system → implementation → evidence-based visual review → correction. Four modes: Designer, Art Director, Frontend Engineer, Auditor. It never imposes one aesthetic on every product.
+
+## Verification
+```sh
+python3 skills/design-intelligence/scripts/validate.py
+python3 -m unittest discover -s tests -v
+```
+Browser audit (optional, using Playwright already installed in the target project): copy `scripts/audit-browser.cjs` into that project, then run `node audit-browser.cjs http://localhost:3000/ ./design-audit`. Install compatible Playwright and its browsers if absent; see official docs. The script is diagnostic, not proof of WCAG compliance.
+
+Read [evaluation protocol](evals/README.md) and [coverage](docs/coverage.md). Real model benchmark results are not yet established. Source links are a curated research starting point, not copied brand manuals. Verify current versions and live interfaces during each project.
+
+MIT license for original content; third-party sources and trademarks retain their respective rights.

@@ -1,0 +1,2 @@
+# Repository guidance
+Maintain the portable Agent Skills directory and original evidence-led content. Keep SKILL.md concise and references task-selectable. Do not add paid dependencies or copied proprietary assets. Date factual research and distinguish live observations from proposed analysis. Run python3 skills/design-intelligence/scripts/validate.py and python3 -m unittest discover -s tests -v before release. Browser/model evaluation results must be genuine and reproducible. Keep public repository free of secrets and private project material.
